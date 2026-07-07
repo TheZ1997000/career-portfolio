@@ -1,0 +1,8 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# 勿提交敏感信息（若日后填入请本地保留）
+# profile.md 中含联系方式时可改为仅本地维护
