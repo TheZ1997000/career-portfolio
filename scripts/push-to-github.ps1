@@ -26,7 +26,11 @@ git add -A
 git status --short
 
 Write-Host "`n[3/4] git commit..."
-git commit -m "Sync career portfolio: 5 projects and resume outputs"
+$commitTitle = "Sync career portfolio: 10 projects and resume 2026-07-07"
+$commitBody = @"
+Add metrics dictionary, MCP engineering, scan report, P1 drafts, and updated resume output.
+"@
+git commit -m $commitTitle -m $commitBody
 if ($LASTEXITCODE -ne 0) { Write-Host "      (no new commit)" }
 
 Write-Host "`n[4/4] git push..."

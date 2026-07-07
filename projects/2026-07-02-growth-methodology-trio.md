@@ -17,6 +17,7 @@
 - 设计 **A/B 实验标准模板**（L1～L5 指标分层 + 基线/uplift + 事前 success criteria）
 - 设计 **群健康度指标 GHS**（池子减法 + 30d 活跃 + PLQ 运营包 + 告警阈值）
 - 设计 **国家×渠道用户画像模板**（Pulse + PLQ + 活动配置映射表）
+- 建立 **私域-站内竞争框架**：入池前盟友 vs 入池后竞争；增量/频次/补贴效率三问法（MY 复核销 **71.4%**）
 - MY 微信首版实装：`build_my_loyalty_layers.py`、Bitable 同步、Pampas 企划 L5 对照
 - 写入 ROADMAP §1.5 与 `docs/templates/` 三份定稿文档
 
